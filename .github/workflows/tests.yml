@@ -17,21 +17,21 @@ jobs:
     steps:
       # composer.json uses path repositories to ../api, ../scope and the adapters, so every repo is
       # checked out as a sibling in work/ (same trick as fiber-interop.github.io's pages workflow).
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { path: work/process }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: fiber-interop/api, path: work/api, fetch-depth: 0 }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: fiber-interop/scope, path: work/scope, fetch-depth: 0 }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: fiber-interop/revolt, path: work/revolt, fetch-depth: 0 }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: fiber-interop/amp, path: work/amp, fetch-depth: 0 }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: fiber-interop/react, path: work/react, fetch-depth: 0 }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: fiber-interop/phasync, path: work/phasync, fetch-depth: 0 }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with: { repository: fiber-interop/swoole, path: work/swoole, fetch-depth: 0 }
 
       - uses: shivammathur/setup-php@v2
